@@ -28,6 +28,7 @@
   {% endif %}
   {% if page.collection_style == 'entrsl' %}<script type="module" src="{{ '/assets/js/hero-diamond-3d.js' | relative_url }}"></script>{% endif %}
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"{% if page.layout == 'paper' %}Review{% else %}WebPage{% endif %}","name":{{ meta_title | jsonify }},"description":{{ meta_description | jsonify }},"url":{{ canonical_url | jsonify }},"image":{{ social_image | jsonify }},"publisher":{"@type":"Organization","name":"EntrLabs","url":"https://entr.cc/entrlabs"},"author":{"@type":"Person","name":"Joseph E. Iesue","url":"https://josephiesue.com"}}</script>
+  <script defer src="https://entr.cc/entr-audience-v1.js" data-entr-analytics="1"></script>
 </head>
 <body>
   <div class="top-rule"></div>
